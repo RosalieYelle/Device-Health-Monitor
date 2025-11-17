@@ -30,8 +30,8 @@ func main() {
 	// Device CRUD
 	r.POST("/devices/create", controllers.CreateDevice)
 	r.GET("/devices", controllers.GetDevices)
-	r.PUT("/devices/update", controllers.UpdateDevice)
-	r.DELETE("/devices/delete", controllers.DeleteDevice)
+	r.PUT("/devices/:id", controllers.UpdateDevice)
+	r.DELETE("/devices/:id", controllers.DeleteDevice)
 
 	// Metrics endpoint
 	r.POST("/devices/:id/metrics", controllers.CreateMetrics)
