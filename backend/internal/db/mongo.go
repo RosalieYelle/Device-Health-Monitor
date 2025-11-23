@@ -1,3 +1,4 @@
+// MongoDB connection
 package db
 
 import (
@@ -49,6 +50,7 @@ func Connect(uri string, dbName string) {
 	DeviceCollection = client.Database(dbName).Collection("devices")
 	//same as above but for users
 	UserCollection = client.Database(dbName).Collection("users")
+	MetricsCollection = client.Database(dbName).Collection("metrics")
 }
 
 func Disconnect() {
